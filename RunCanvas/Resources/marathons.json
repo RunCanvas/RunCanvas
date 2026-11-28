@@ -8,7 +8,7 @@
       "courses": [
         "Half"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/2026-positive-half-marathon",
       "source": "kormarathon.com",
       "type": "대회",
@@ -28,7 +28,7 @@
         "Half",
         "Full"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/2026-namwon-chunghyang-national-marathon",
       "source": "kormarathon.com",
       "type": "대회",
@@ -49,7 +49,7 @@
         "5km",
         "10km"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/2026-kind-seo-gu-study-room-give-run-dfe28bfd5a4a46dcaac5d0334a35d1c2",
       "source": "kormarathon.com",
       "type": "테마런",
@@ -65,7 +65,7 @@
       "courses": [
         "10km"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/2026-long-run-aafaeb7ee8e740cc999eedd4ec700e1f",
       "source": "kormarathon.com",
       "type": "테마런",
@@ -83,7 +83,7 @@
         "3.5km",
         "7km"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/2026-spotv-night-run-let-s-run-park-seoul-09137a501011467590f53bedd3c5d93c",
       "source": "kormarathon.com",
       "type": "테마런",
@@ -102,7 +102,7 @@
         "5km",
         "10km"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/2027-seoul-world-youth-day-success-commemoration-peace-run",
       "source": "kormarathon.com",
       "type": "테마런",
@@ -123,7 +123,7 @@
         "5km",
         "10km"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/bathrun-2026",
       "source": "kormarathon.com",
       "type": "테마런",
