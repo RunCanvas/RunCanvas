@@ -10,7 +10,7 @@
         "10km",
         "Half"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/2026-saehan-media-marathon",
       "source": "kormarathon.com",
       "type": "대회",
@@ -28,7 +28,7 @@
         "10km",
         "Half"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/seoul-love-marathon-2026",
       "source": "kormarathon.com",
       "type": "대회",
@@ -48,7 +48,7 @@
         "10km",
         "Half"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/2026-sports-seoul-half-marathon",
       "source": "kormarathon.com",
       "type": "대회",
@@ -65,7 +65,7 @@
         "10km",
         "Half"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/2026-wonju-chiak-marathon-7f764242a3364d45abb444a8af69b83f",
       "source": "kormarathon.com",
       "type": "대회",
@@ -82,7 +82,7 @@
         "5km",
         "10km"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/2026-jeongeup-community-flea-market-run",
       "source": "kormarathon.com",
       "type": "테마런",
@@ -100,7 +100,7 @@
         "5km",
         "10km"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/2026-cheonan-hope-sharing-marathon-f5e887b0df1d4bbdb046f7b0ae6aa98e",
       "source": "kormarathon.com",
       "type": "대회",
@@ -120,7 +120,7 @@
         "10km",
         "Half"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/gaya-royal-capital-gimhae-national-marathon",
       "source": "kormarathon.com",
       "type": "대회",
@@ -139,7 +139,7 @@
         "5km",
         "10km"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/14th-ahn-jung-geun-peace-marathon",
       "source": "kormarathon.com",
       "type": "대회",
@@ -159,7 +159,7 @@
         "5km",
         "10km"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/2nd-cheonan-independence-hall-marathon",
       "source": "kormarathon.com",
       "type": "대회",
@@ -177,7 +177,7 @@
       "courses": [
         "10km"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/9th-gwangjin-gu-mayor-s-cup-athletics-competition-d83e36e5d791418f9c2c339b7fca3730",
       "source": "kormarathon.com",
       "type": "대회",
