@@ -378,7 +378,7 @@
         "10km",
         "Half"
       ],
-      "status": "open",
+      "status": "closed",
       "signup_url": "https://www.kormarathon.com/ko/races/3rd-positive-power-marathon",
       "source": "kormarathon.com",
       "type": "대회",
@@ -414,7 +414,7 @@
       "courses": [
         "6.4km"
       ],
-      "status": "open",
+      "status": "closed",
       "signup_url": "https://www.kormarathon.com/ko/races/2026-yi-sun-sin-run-festa-09c5c89e2a2748e389a6a9c36b8ef321",
       "source": "kormarathon.com",
       "type": "테마런",
@@ -813,6 +813,25 @@
       "image_url": "https://www.kormarathon.com/api/request-assets/public/2ed8db78-acf0-4b90-bd1b-f7b5be26fa73/display",
       "reg_start_date": "2026-10-12",
       "reg_end_date": "2026-10-26"
+    },
+    {
+      "name": "전북특별자치도 3.1절 마라톤",
+      "event_date": "2027-02-28",
+      "region": "전북",
+      "place": "전주월드컵경기장",
+      "courses": [
+        "5km",
+        "10km",
+        "Half",
+        "31km"
+      ],
+      "status": "open",
+      "signup_url": "https://www.kormarathon.com/ko/races/jeonbuk-state-3-1-marathon-9429e4489877499ba0179eb4e1fcba50",
+      "source": "kormarathon.com",
+      "type": "대회",
+      "tags": [],
+      "image_url": "https://www.kormarathon.com/api/request-assets/public/b978e961-feef-4279-9769-a21816b3d2ad/display",
+      "fee_min": 45000
     },
     {
       "name": "2027 머니투데이방송 삼일절 마라톤",
