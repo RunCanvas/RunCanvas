@@ -9,7 +9,7 @@
         "10km",
         "23km"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/2026-moak-trail-run-41df47c07e1b4237a10110f2eef09945",
       "source": "kormarathon.com",
       "type": "테마런",
@@ -25,7 +25,7 @@
       "courses": [
         "14km"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/sawe-2026-world-record-international-marathon-festival",
       "source": "kormarathon.com",
       "type": "대회",
@@ -42,7 +42,7 @@
         "5km",
         "10km"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/2026-hanam-misa-lake-energy-run",
       "source": "kormarathon.com",
       "type": "테마런",
@@ -61,7 +61,7 @@
         "5km",
         "10km"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/2026-hug-run",
       "source": "kormarathon.com",
       "type": "테마런",
@@ -79,7 +79,7 @@
         "5km",
         "10km"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/earth-ulsan-run-53906641b4d040c594c02b5f7210c452",
       "source": "kormarathon.com",
       "type": "테마런",
@@ -95,7 +95,7 @@
       "courses": [
         "Half"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/oak-valley-winter-half-marathon",
       "source": "kormarathon.com",
       "type": "대회",
@@ -114,7 +114,7 @@
         "10km",
         "Half"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/national-marathon-association-2026-gold-run-race-9edbeefdd0fb40db98fcf9316e00c03a",
       "source": "kormarathon.com",
       "type": "대회",
@@ -132,7 +132,7 @@
         "10km",
         "Half"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/23rd-hangang-citizen-marathon",
       "source": "kormarathon.com",
       "type": "대회",
@@ -152,7 +152,7 @@
         "10km",
         "Half"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/4th-garden5-life-race-f989573765a34eaaa804837455213e7d",
       "source": "kormarathon.com",
       "type": "대회",
@@ -303,7 +303,7 @@
         "5km",
         "10km"
       ],
-      "status": "open",
+      "status": "closed",
       "signup_url": "https://www.kormarathon.com/ko/races/2026-seongnam-heritage-run-2c45567a9e3d44eda24de02de2d8eb29",
       "source": "kormarathon.com",
       "type": "테마런",
