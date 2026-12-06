@@ -9,7 +9,7 @@
         "10km",
         "Full"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/2026-busan-international-marathon",
       "source": "kormarathon.com",
       "type": "대회",
@@ -30,7 +30,7 @@
         "5km",
         "10km"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/2026-youth-run",
       "source": "kormarathon.com",
       "type": "테마런",
@@ -50,7 +50,7 @@
         "10km",
         "Half"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/2026-hwasun-dolmen-marathon-056fe86f722045a29882f0bce46ad72f",
       "source": "kormarathon.com",
       "type": "대회",
@@ -67,7 +67,7 @@
         "5km",
         "10km"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/2026-jeongeup-hometown-love-marathon-5b10e501c99d484f8311dea3aec5e08e",
       "source": "kormarathon.com",
       "type": "대회",
@@ -87,7 +87,7 @@
         "10km",
         "Half"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/20th-yangsan-national-half-marathon",
       "source": "kormarathon.com",
       "type": "대회",
@@ -106,7 +106,7 @@
         "10km",
         "Half"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/2nd-hwang-young-jo-road-race",
       "source": "kormarathon.com",
       "type": "대회",
@@ -329,7 +329,7 @@
         "10km",
         "Half"
       ],
-      "status": "open",
+      "status": "closed",
       "signup_url": "https://www.kormarathon.com/ko/races/the-5th-bamseom-marathon",
       "source": "kormarathon.com",
       "type": "대회",
