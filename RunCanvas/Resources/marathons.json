@@ -571,6 +571,27 @@
       "fee_min": 10000
     },
     {
+      "name": "2027 고구려마라톤 with XEXYMIX",
+      "event_date": "2027-02-21",
+      "region": "서울",
+      "place": "성북구 우이천 다목적광장 (서울 성북구 석관동 3)",
+      "courses": [
+        "10km",
+        "Half",
+        "32km",
+        "Full"
+      ],
+      "status": "open",
+      "signup_url": "https://www.kormarathon.com/ko/races/2027-goguryeo-marathon-d4d6ac9dde7049cba33f280735bbcaad",
+      "source": "kormarathon.com",
+      "type": "대회",
+      "tags": [
+        "풀코스"
+      ],
+      "image_url": "https://www.kormarathon.com/api/request-assets/public/c5f1518c-85d9-4de4-a5ce-b51903363657/display",
+      "fee_min": 50000
+    },
+    {
       "name": "2027 전마협 청주 무심천 투데이 마라톤",
       "event_date": "2027-02-21",
       "region": "충북",
@@ -660,26 +681,6 @@
       "tags": [],
       "image_url": "https://www.kormarathon.com/api/request-assets/public/55bfbaa0-50f3-4b18-aad4-543be45a9b3b/display",
       "fee_min": 45000
-    },
-    {
-      "name": "2027 고구려 마라톤",
-      "event_date": "2027-02-28",
-      "region": "서울",
-      "place": "한강시민공원 뚝섬유원지 수변마당",
-      "courses": [
-        "10km",
-        "Half",
-        "32km",
-        "Full"
-      ],
-      "status": null,
-      "signup_url": "https://www.kormarathon.com/ko/races/2027-goguryeo-marathon-d4d6ac9dde7049cba33f280735bbcaad",
-      "source": "kormarathon.com",
-      "type": "대회",
-      "tags": [
-        "풀코스"
-      ],
-      "image_url": "https://www.kormarathon.com/og-default.png"
     },
     {
       "name": "2027 대구마라톤",
@@ -843,7 +844,7 @@
         "10km",
         "Half"
       ],
-      "status": "open",
+      "status": "closed",
       "signup_url": "https://www.kormarathon.com/ko/races/21st-changnyeong-bugok-hot-springs-marathon-8c791184a616476d9c3f18d4ea2d0478",
       "source": "kormarathon.com",
       "type": "대회",
