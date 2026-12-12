@@ -10,7 +10,7 @@
         "10km",
         "Half"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/2026-one-more-run-e2a056302708429c915aceb7c34e132b",
       "source": "kormarathon.com",
       "type": "테마런",
@@ -27,7 +27,7 @@
         "5km",
         "10km"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/2026-seongnam-heritage-run-2c45567a9e3d44eda24de02de2d8eb29",
       "source": "kormarathon.com",
       "type": "테마런",
@@ -44,7 +44,7 @@
         "5km",
         "10km"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/2026-support-run-for-child-heads-of-household",
       "source": "kormarathon.com",
       "type": "테마런",
@@ -67,7 +67,7 @@
         "15km",
         "28km"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/2026-yonhap-news-hanam-international-trail-run-festival-44ea415725f745708495f2cc23bd8810",
       "source": "kormarathon.com",
       "type": "테마런",
@@ -84,7 +84,7 @@
         "7.5km",
         "15km"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/2026-pyeongchang-snow-run-6411481ca7cc47bd98ba976fda8088e5",
       "source": "kormarathon.com",
       "type": "테마런",
@@ -102,7 +102,7 @@
         "10km",
         "Half"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/3rd-positive-power-marathon",
       "source": "kormarathon.com",
       "type": "대회",
@@ -121,7 +121,7 @@
         "5km",
         "10km"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/hwaseong-race-b82c8eed744545a487a4b74a0154e0d5",
       "source": "kormarathon.com",
       "type": "테마런",
