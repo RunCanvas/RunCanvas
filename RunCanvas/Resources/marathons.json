@@ -1015,7 +1015,7 @@
         "50km",
         "100km"
       ],
-      "status": null,
+      "status": "open",
       "signup_url": "https://www.kormarathon.com/ko/races/2027-geumgang-ultramarathon-gum-2027-97660c34d4d746b99e1d8e81b3fd7f9c",
       "source": "kormarathon.com",
       "type": "대회",
