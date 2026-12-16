@@ -906,7 +906,7 @@
         "10km",
         "15km"
       ],
-      "status": null,
+      "status": "closed",
       "signup_url": "https://www.kormarathon.com/ko/races/2027-nanum-race-in-yongin-8059516c4c7e4aa288a06adedaea42be",
       "source": "kormarathon.com",
       "type": "테마런",
