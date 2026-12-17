@@ -11,7 +11,7 @@
         "20km",
         "Full"
       ],
-      "status": null,
+      "status": "closed",
       "signup_url": "https://www.kormarathon.com/ko/races/2026-geumsan-year-end-free-invitation-marathon-festival-faf1374eedfa4c61b6f11f8d49586150",
       "source": "kormarathon.com",
       "type": "대회",
@@ -70,7 +70,7 @@
         "5km",
         "10km"
       ],
-      "status": "open",
+      "status": "closed",
       "signup_url": "https://www.kormarathon.com/ko/races/2027-new-years-sunrise-run",
       "source": "kormarathon.com",
       "type": "테마런",
@@ -341,7 +341,7 @@
         "32km",
         "Full"
       ],
-      "status": "open",
+      "status": "closed",
       "signup_url": "https://www.kormarathon.com/ko/races/2027-goguryeo-marathon-d4d6ac9dde7049cba33f280735bbcaad",
       "source": "kormarathon.com",
       "type": "대회",
@@ -540,6 +540,22 @@
       "tags": [],
       "image_url": "https://www.kormarathon.com/api/request-assets/public/20ae406d-84c4-44c0-b7ef-c678e8e678a2/display",
       "fee_min": 35000
+    },
+    {
+      "name": "서대문독립민주마라톤",
+      "event_date": "2027-03-01",
+      "region": "서울",
+      "place": "서대문형무소역사관(서울 서대문구 통일로 251)",
+      "courses": [
+        "3.1km",
+        "5km",
+        "10km"
+      ],
+      "status": "open",
+      "signup_url": "https://www.kormarathon.com/ko/races/서대문독립민주마라톤-a745ebd893c846ba800e7a43a7ba4bb0",
+      "source": "kormarathon.com",
+      "type": "대회",
+      "tags": []
     },
     {
       "name": "2027 무주 반딧불 하프 마라톤",
