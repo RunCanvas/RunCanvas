@@ -213,7 +213,7 @@
         "Half",
         "32km"
       ],
-      "status": null,
+      "status": "open",
       "signup_url": "https://www.kormarathon.com/ko/races/2027-hwaseong-gungpyeonghang-winter-training-marathon-d98b7e35700c44f68bd99a384dd2730c",
       "source": "kormarathon.com",
       "type": "대회",
@@ -230,7 +230,7 @@
         "5km",
         "10km"
       ],
-      "status": null,
+      "status": "open",
       "signup_url": "https://www.kormarathon.com/ko/races/2027-daegwallyeong-nude-marathon-42ea1c95d55e49c5ac957fe6da79f94c",
       "source": "kormarathon.com",
       "type": "대회",
