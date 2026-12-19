@@ -11,7 +11,7 @@
         "20km",
         "Full"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/2026-geumsan-year-end-free-invitation-marathon-festival-faf1374eedfa4c61b6f11f8d49586150",
       "source": "kormarathon.com",
       "type": "대회",
@@ -31,7 +31,7 @@
         "10km",
         "Half"
       ],
-      "status": "closed",
+      "status": null,
       "signup_url": "https://www.kormarathon.com/ko/races/2nd-youth-relay-marathon",
       "source": "kormarathon.com",
       "type": "대회",
