@@ -1,47 +1,6 @@
 {
   "events": [
     {
-      "name": "2026 금산 송년 무료 초청 마라톤 축제",
-      "event_date": "2026-12-19",
-      "region": "충남",
-      "place": "금산인삼엑스포주차장",
-      "courses": [
-        "4km",
-        "10km",
-        "20km",
-        "Full"
-      ],
-      "status": null,
-      "signup_url": "https://www.kormarathon.com/ko/races/2026-geumsan-year-end-free-invitation-marathon-festival-faf1374eedfa4c61b6f11f8d49586150",
-      "source": "kormarathon.com",
-      "type": "대회",
-      "tags": [
-        "풀코스"
-      ],
-      "image_url": "https://www.kormarathon.com/api/request-assets/public/38f556af-95f5-4db7-ba42-f0bf9f1eb0cc/display",
-      "fee_min": 5000
-    },
-    {
-      "name": "제2회 청춘 릴레이 마라톤",
-      "event_date": "2026-12-19",
-      "region": "서울",
-      "place": "상암월드컵공원 평화의광장",
-      "courses": [
-        "5km",
-        "10km",
-        "Half"
-      ],
-      "status": null,
-      "signup_url": "https://www.kormarathon.com/ko/races/2nd-youth-relay-marathon",
-      "source": "kormarathon.com",
-      "type": "대회",
-      "tags": [],
-      "image_url": "https://res.cloudinary.com/dbst091yt/image/upload/w_800,f_auto,q_auto:good/v1786691796/kormarathon/events/event-images-1786691795922.jpg",
-      "reg_start_date": "2026-08-10",
-      "reg_end_date": "2026-12-09",
-      "fee_min": 50000
-    },
-    {
       "name": "2026 코리아 시즌 레이스",
       "event_date": "2026-12-26",
       "region": "서울",
