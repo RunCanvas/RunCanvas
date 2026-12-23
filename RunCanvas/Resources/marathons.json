@@ -517,6 +517,24 @@
       "tags": []
     },
     {
+      "name": "2027 안양천 새봄맞이 마라톤",
+      "event_date": "2027-03-06",
+      "region": "서울",
+      "place": "신정교 하부 영롱이 억새구장 (영등포구 문래동5가 31)",
+      "courses": [
+        "5km",
+        "10km",
+        "Half"
+      ],
+      "status": "open",
+      "signup_url": "https://www.kormarathon.com/ko/races/2027-anyangcheon-spring-marathon-318b7be82f8845669706085d74ef9cd9",
+      "source": "kormarathon.com",
+      "type": "대회",
+      "tags": [],
+      "image_url": "https://www.kormarathon.com/api/request-assets/public/869c33d6-4382-46de-a3fe-ff05855de24b/display",
+      "fee_min": 50000
+    },
+    {
       "name": "2027 무주 반딧불 하프 마라톤",
       "event_date": "2027-03-07",
       "region": "전북",
@@ -550,6 +568,26 @@
       "tags": [],
       "image_url": "https://www.kormarathon.com/api/request-assets/public/f1073d80-3a07-4a3f-a39f-cd9a8125f8b6/display",
       "fee_min": 40000
+    },
+    {
+      "name": "제15회 안중근 평화 마라톤 대회",
+      "event_date": "2027-03-07",
+      "region": "서울",
+      "place": "여의도한강공원 물빛광장",
+      "courses": [
+        "5km",
+        "10km",
+        "Half"
+      ],
+      "status": "open",
+      "signup_url": "https://www.kormarathon.com/ko/races/ahn-jung-geun-peace-marathon-377b5a66ad864f5caf5a579e6ad433f9",
+      "source": "kormarathon.com",
+      "type": "대회",
+      "tags": [
+        "기부·공익"
+      ],
+      "image_url": "https://www.kormarathon.com/api/request-assets/public/3ff26252-87b5-484a-a55f-4f9c849bba15/display",
+      "fee_min": 50000
     },
     {
       "name": "2027 금산 인삼 웰빙 마라톤대회",
@@ -586,6 +624,24 @@
       "tags": [],
       "image_url": "https://www.kormarathon.com/api/request-assets/public/b02f99a4-0bea-4c38-b9f5-8b51fe41d87b/display",
       "fee_min": 15000
+    },
+    {
+      "name": "제5회 코리아오픈레이스",
+      "event_date": "2027-03-13",
+      "region": "서울",
+      "place": "뚝섬한강공원 수변광장",
+      "courses": [
+        "5km",
+        "10km",
+        "Half"
+      ],
+      "status": "open",
+      "signup_url": "https://www.kormarathon.com/ko/races/korea-open-race-fa305d7772744bfebfe9466a5d01437e",
+      "source": "kormarathon.com",
+      "type": "테마런",
+      "tags": [],
+      "image_url": "https://www.kormarathon.com/api/request-assets/public/d6775de3-09c6-4c1b-960c-e3557396334f/display",
+      "fee_min": 40000
     },
     {
       "name": "2027 부산 다대포 마라톤 대회",
@@ -693,6 +749,24 @@
       "image_url": "https://www.kormarathon.com/api/request-assets/public/4ab87407-fe89-46e0-ab3d-2e05a0153074/display"
     },
     {
+      "name": "제17회 여의도 벚꽃 마라톤대회",
+      "event_date": "2027-03-20",
+      "region": "서울",
+      "place": "신정교하부육상트랙구장 (영등포구 영등포로2길 62)",
+      "courses": [
+        "5km",
+        "10km",
+        "Half"
+      ],
+      "status": "open",
+      "signup_url": "https://www.kormarathon.com/ko/races/the-17th-yeouido-cherry-blossom-marathon-decfceceaf164d5a85c2ab1b9dc6b704",
+      "source": "kormarathon.com",
+      "type": "대회",
+      "tags": [],
+      "image_url": "https://www.kormarathon.com/api/request-assets/public/e0c6c8cc-3a3c-4bde-b376-7ea2f1f02193/display",
+      "fee_min": 50000
+    },
+    {
       "name": "2027 서울마라톤 (동마, 동아 마라톤)",
       "event_date": "2027-03-21",
       "region": "서울",
@@ -711,6 +785,26 @@
       "image_url": "https://res.cloudinary.com/dbst091yt/image/upload/w_800,f_auto,q_auto:good/v1776406813/kormarathon/events/event-images-1776406812579.jpg",
       "reg_start_date": "2027-06-01",
       "reg_end_date": "2027-06-02"
+    },
+    {
+      "name": "2027 아산희망나눔마라톤대회",
+      "event_date": "2027-03-21",
+      "region": "충남",
+      "place": "아산 은행나무길",
+      "courses": [
+        "2.5km",
+        "5km",
+        "10km"
+      ],
+      "status": "open",
+      "signup_url": "https://www.kormarathon.com/ko/races/2027-asan-hope-sharing-marathon-0e42010dd6764e908e8afba5aeff1bf8",
+      "source": "kormarathon.com",
+      "type": "대회",
+      "tags": [
+        "기부·공익"
+      ],
+      "image_url": "https://www.kormarathon.com/api/request-assets/public/41037233-ad48-4c70-8dad-8d9717a58c0c/display",
+      "fee_min": 21000
     },
     {
       "name": "제12회 김대중 평화 마라톤",
@@ -754,6 +848,23 @@
       "fee_min": 20000
     },
     {
+      "name": "제2회 입춘대길(入春大吉) 춘천 소양강마라톤대회",
+      "event_date": "2027-03-27",
+      "region": "강원",
+      "place": "춘천 소양강댐 하류 주차장 (신샘밭로 860)",
+      "courses": [
+        "5km",
+        "10km"
+      ],
+      "status": "open",
+      "signup_url": "https://www.kormarathon.com/ko/races/the-2nd-chuncheon-soyanggang-marathon-2027-f76ff77155c04838bb4a86a9294898a4",
+      "source": "kormarathon.com",
+      "type": "대회",
+      "tags": [],
+      "image_url": "https://www.kormarathon.com/api/request-assets/public/90b5831f-04ff-4016-b4c0-334973af6ded/display",
+      "fee_min": 50000
+    },
+    {
       "name": "제26회 합천벚꽃마라톤",
       "event_date": "2027-03-28",
       "region": "경남",
@@ -773,6 +884,23 @@
       ],
       "image_url": "https://www.kormarathon.com/api/request-assets/public/1dba8c30-a550-4be2-8e90-dcd681fd6203/display",
       "fee_min": 20000
+    },
+    {
+      "name": "제34회 3.15 마라톤대회",
+      "event_date": "2027-03-28",
+      "region": "경남",
+      "place": "마산 3.15 해양누리공원",
+      "courses": [
+        "5km",
+        "10km"
+      ],
+      "status": "open",
+      "signup_url": "https://www.kormarathon.com/ko/races/3-15-marathon-6f1112df3bf94b43b569af1d4250a250",
+      "source": "kormarathon.com",
+      "type": "대회",
+      "tags": [],
+      "image_url": "https://www.kormarathon.com/api/request-assets/public/c7b64ae3-aef0-4703-9857-fa19e0770467/display",
+      "fee_min": 18000
     },
     {
       "name": "제3회 영광광풍마라톤",
@@ -815,6 +943,24 @@
       "fee_min": 20000
     },
     {
+      "name": "버닝런 2027",
+      "event_date": "2027-04-03",
+      "region": "서울",
+      "place": "여의도 한강공원 너른들판 (물빛무대 앞)",
+      "courses": [
+        "5km",
+        "7km",
+        "10km"
+      ],
+      "status": null,
+      "signup_url": "https://www.kormarathon.com/ko/races/burning-run-2027-62ded8f475db4b2fb4972c67c47d44a8",
+      "source": "kormarathon.com",
+      "type": "테마런",
+      "tags": [],
+      "image_url": "https://www.kormarathon.com/api/request-assets/public/5e243767-55f4-4a9a-9c4c-80d81a77d3d6/display",
+      "fee_min": 45000
+    },
+    {
       "name": "2027 영주소백산마라톤대회",
       "event_date": "2027-04-04",
       "region": "경북",
@@ -836,6 +982,27 @@
       "fee_min": 30000
     },
     {
+      "name": "2027 월드런 마라톤 페스타",
+      "event_date": "2027-04-10",
+      "region": "충남",
+      "place": "금산 인삼 엑스포 주차장·광장",
+      "courses": [
+        "4km",
+        "10km",
+        "Half",
+        "Full"
+      ],
+      "status": "open",
+      "signup_url": "https://www.kormarathon.com/ko/races/2027-world-run-marathon-festa-66346a8bb6c447aea083431779d3169f",
+      "source": "kormarathon.com",
+      "type": "대회",
+      "tags": [
+        "풀코스"
+      ],
+      "image_url": "https://www.kormarathon.com/api/request-assets/public/566af17d-9638-49dd-afd4-0b56341dbe97/display",
+      "fee_min": 35000
+    },
+    {
       "name": "제16회 양천마라톤대회",
       "event_date": "2027-04-10",
       "region": "서울",
@@ -850,6 +1017,58 @@
       "type": "대회",
       "tags": [],
       "image_url": "https://www.kormarathon.com/api/request-assets/public/1489735d-91de-4b8a-a4e1-875ff4c0da8c/display"
+    },
+    {
+      "name": "제23회 청남대 울트라 마라톤 대회",
+      "event_date": "2027-04-10",
+      "region": "충북",
+      "place": "청남대 (청주시 상당구 문의면 청남대길 646)",
+      "courses": [
+        "100km"
+      ],
+      "status": null,
+      "signup_url": "https://www.kormarathon.com/ko/races/23rd-cheongnamdae-ultra-marathon-939fd71a6722400a943aaf70cbe467b0",
+      "source": "kormarathon.com",
+      "type": "대회",
+      "tags": [],
+      "image_url": "https://www.kormarathon.com/api/request-assets/public/c5ce603a-b37b-4cc0-a511-7de9a77f95f5/display",
+      "fee_min": 100000
+    },
+    {
+      "name": "2027 고래마라톤",
+      "event_date": "2027-04-11",
+      "region": "울산",
+      "place": "울산 태화강 둔치 (태화교 아래)",
+      "courses": [
+        "5km",
+        "10km",
+        "Half"
+      ],
+      "status": "open",
+      "signup_url": "https://www.kormarathon.com/ko/races/ulsan-whale-marathon-f7ff0d24d29e48f1a6d2ece35c58f36b",
+      "source": "kormarathon.com",
+      "type": "대회",
+      "tags": [],
+      "image_url": "https://www.kormarathon.com/api/request-assets/public/96ddafaa-b810-4d1c-8f3f-d4bee90136c4/display",
+      "fee_min": 25000
+    },
+    {
+      "name": "2027 부안해변마라톤대회",
+      "event_date": "2027-04-11",
+      "region": "전북",
+      "place": "변산해수욕장",
+      "courses": [
+        "5km",
+        "10km",
+        "Half"
+      ],
+      "status": null,
+      "signup_url": "https://www.kormarathon.com/ko/races/2027-buan-beach-marathon-011cc4770a9741db91c513d549932aef",
+      "source": "kormarathon.com",
+      "type": "대회",
+      "tags": [],
+      "image_url": "https://www.kormarathon.com/api/request-assets/public/bec512ee-11c7-40e0-b321-4ed0956c3e3c/display",
+      "fee_min": 35000
     },
     {
       "name": "2027 인천 K-마라톤대회",
@@ -872,6 +1091,42 @@
       "fee_min": 40000
     },
     {
+      "name": "제2회 안양천 벚꽃 마라톤",
+      "event_date": "2027-04-11",
+      "region": "서울",
+      "place": "신정교 하부 안양천 영롱이 억새구장 (영등포구 문래동5가 31)",
+      "courses": [
+        "5km",
+        "10km",
+        "Half"
+      ],
+      "status": "open",
+      "signup_url": "https://www.kormarathon.com/ko/races/2nd-anyangcheon-cherry-blossom-marathon-40a350a55f704d60a6458f9dd208f873",
+      "source": "kormarathon.com",
+      "type": "대회",
+      "tags": [],
+      "image_url": "https://www.kormarathon.com/api/request-assets/public/f7130103-3572-48ce-b3d9-c43aa197846e/display",
+      "fee_min": 50000
+    },
+    {
+      "name": "2027 전마협 무안 해안 노을길 전국 걷기 및 마라톤대회",
+      "event_date": "2027-04-17",
+      "region": "전남",
+      "place": "무안 낙지공원",
+      "courses": [
+        "5km",
+        "10km",
+        "Half"
+      ],
+      "status": "open",
+      "signup_url": "https://www.kormarathon.com/ko/races/2027-jeonmahyeop-muan-sunsetroad-marathon-463ef82d4f8e45858873d84db6742f69",
+      "source": "kormarathon.com",
+      "type": "대회",
+      "tags": [],
+      "image_url": "https://www.kormarathon.com/api/request-assets/public/454a8aa5-cacb-4807-a1cb-22a0245b8036/display",
+      "fee_min": 35000
+    },
+    {
       "name": "2027 나눔 레이스 인 용인",
       "event_date": "2027-04-18",
       "region": "경기",
@@ -890,6 +1145,42 @@
       ],
       "image_url": "https://www.kormarathon.com/api/request-assets/public/0dd38069-7217-45b5-84f1-cda349944a80/display",
       "fee_min": 45000
+    },
+    {
+      "name": "2027 송도 이봉주마라톤",
+      "event_date": "2027-04-18",
+      "region": "인천",
+      "place": "인천대학교 송도캠퍼스 (연수구 아카데미로 119)",
+      "courses": [
+        "5km",
+        "10km",
+        "Half"
+      ],
+      "status": "open",
+      "signup_url": "https://www.kormarathon.com/ko/races/2027-song-do-lee-bong-ju-marathon-eab77b1d142f492787ae5c1073516c65",
+      "source": "kormarathon.com",
+      "type": "대회",
+      "tags": [],
+      "image_url": "https://www.kormarathon.com/api/request-assets/public/335ee91a-585b-441b-8e6f-0f2e36d83529/display",
+      "fee_min": 45000
+    },
+    {
+      "name": "2027 제4회 무등산 더블하트 국제 트레일런",
+      "event_date": "2027-04-18",
+      "region": "광주",
+      "place": "조선대학교 대운동장 및 무등산 일대",
+      "courses": [
+        "16km",
+        "40km",
+        "50km"
+      ],
+      "status": "open",
+      "signup_url": "https://www.kormarathon.com/ko/races/mudeungsan-double-heart-trail-run-2ba9c1c15aae479393a006e88208a290",
+      "source": "kormarathon.com",
+      "type": "테마런",
+      "tags": [],
+      "image_url": "https://www.kormarathon.com/api/request-assets/public/a26d5698-c222-4cea-a27a-62cfaed1011d/display",
+      "fee_min": 90000
     },
     {
       "name": "제6회 UTMB INDEX 17산 90KM 산불조심",
@@ -940,6 +1231,95 @@
       "type": "테마런",
       "tags": [],
       "image_url": "https://www.kormarathon.com/api/request-assets/public/0783c6f6-67d1-4d81-9c74-04b53626fc0a/display"
+    },
+    {
+      "name": "2027 서천 마라톤대회",
+      "event_date": "2027-04-24",
+      "region": "충남",
+      "place": "서천종합운동장 일원",
+      "courses": [
+        "3km",
+        "5km",
+        "10km",
+        "Half"
+      ],
+      "status": "open",
+      "signup_url": "https://www.kormarathon.com/ko/races/seocheon-marathon-9c0591ace79a49afb73b53a4aaab34a3",
+      "source": "kormarathon.com",
+      "type": "대회",
+      "tags": [],
+      "image_url": "https://www.kormarathon.com/api/request-assets/public/93d6f6d5-2b25-498c-bf81-085873ac7293/display",
+      "fee_min": 30000
+    },
+    {
+      "name": "제25회 울산커플마라톤대회",
+      "event_date": "2027-04-25",
+      "region": "울산",
+      "place": "울산대공원 남문광장",
+      "courses": [
+        "5km",
+        "10km"
+      ],
+      "status": null,
+      "signup_url": "https://www.kormarathon.com/ko/races/25th-ulsan-couple-marathon-2b8d95c847f74257b2a803672a4426e8",
+      "source": "kormarathon.com",
+      "type": "대회",
+      "tags": [],
+      "image_url": "https://www.kormarathon.com/api/request-assets/public/7784e873-8ce2-4514-931a-2e0711d5a9e5/display",
+      "fee_min": 25000
+    },
+    {
+      "name": "제25회 통일기원 포항 마라톤대회",
+      "event_date": "2027-04-25",
+      "region": "경북",
+      "place": "포항 종합운동장",
+      "courses": [
+        "5km",
+        "10km",
+        "Half"
+      ],
+      "status": "closed",
+      "signup_url": "https://www.kormarathon.com/ko/races/pohang-marathon-3616715d44e44b2cb9744fb63ee9d2bf",
+      "source": "kormarathon.com",
+      "type": "대회",
+      "tags": [],
+      "image_url": "https://www.kormarathon.com/api/request-assets/public/ce377bd7-dc88-4061-accd-0a9a29a60a11/display",
+      "fee_min": 25000
+    },
+    {
+      "name": "2027 아산 이봉주 희망나눔 마라톤",
+      "event_date": "2027-05-16",
+      "region": "충남",
+      "place": "선문대학교 아산캠퍼스",
+      "courses": [
+        "5km",
+        "10km"
+      ],
+      "status": "open",
+      "signup_url": "https://www.kormarathon.com/ko/races/2027-asan-lee-bong-ju-hope-sharing-marathon-681bcb5d37164cbea3225b4cedcd1719",
+      "source": "kormarathon.com",
+      "type": "대회",
+      "tags": [
+        "기부·공익"
+      ],
+      "image_url": "https://www.kormarathon.com/api/request-assets/public/43c7c386-ed52-43a2-a69a-f9d246e21d67/display",
+      "fee_min": 45000
+    },
+    {
+      "name": "2027 울산런페스타 U-RUN",
+      "event_date": "2027-05-16",
+      "region": "울산",
+      "place": "문수국제양궁장",
+      "courses": [
+        "5km",
+        "10km",
+        "Half"
+      ],
+      "status": "open",
+      "signup_url": "https://www.kormarathon.com/ko/races/2027-울산런페스타-u-run-66cfcfa824324e37b5a3ef4883b61cf8",
+      "source": "kormarathon.com",
+      "type": "테마런",
+      "tags": []
     },
     {
       "name": "소아암 환우돕기 제24회 서울시민 마라톤대회",
@@ -999,6 +1379,43 @@
       "fee_min": 80000
     },
     {
+      "name": "제2회 안양천 장미꽃 축제 마라톤",
+      "event_date": "2027-05-22",
+      "region": "서울",
+      "place": "신정교 하부 영롱이 억새구장 (영등포구 문래동5가 31)",
+      "courses": [
+        "5km",
+        "10km",
+        "Half"
+      ],
+      "status": "open",
+      "signup_url": "https://www.kormarathon.com/ko/races/2nd-anyangcheon-rose-festival-marathon-8aad98dbf1a64a0b978d6fa5a1c40695",
+      "source": "kormarathon.com",
+      "type": "대회",
+      "tags": [],
+      "image_url": "https://www.kormarathon.com/api/request-assets/public/a40e31bf-d73e-480d-83cc-e3f6833efbad/display",
+      "fee_min": 50000
+    },
+    {
+      "name": "제24회 희망드림 새벽강변 국제마라톤대회",
+      "event_date": "2027-05-23",
+      "region": "서울",
+      "place": "여의도한강공원 물빛광장 (영등포구 여의도동 84-9 일대)",
+      "courses": [
+        "3km",
+        "5km",
+        "10km",
+        "Half"
+      ],
+      "status": null,
+      "signup_url": "https://www.kormarathon.com/ko/races/24th-hope-dream-dawn-riverside-international-marathon-ba739a007123474d891362c155a20e82",
+      "source": "kormarathon.com",
+      "type": "대회",
+      "tags": [],
+      "image_url": "https://www.kormarathon.com/api/request-assets/public/178e25bf-736a-4801-a3e1-2e79b58f1ab2/display",
+      "fee_min": 40000
+    },
+    {
       "name": "제4회 마스터즈 하프 마라톤",
       "event_date": "2027-05-23",
       "region": "서울",
@@ -1015,6 +1432,42 @@
       "tags": [],
       "image_url": "https://www.kormarathon.com/api/request-assets/public/7ea97690-64e4-4522-8576-e713cc6a7dc7/display",
       "fee_min": 50000
+    },
+    {
+      "name": "2027 백양산 숲길 건강달리기 대회",
+      "event_date": "2027-05-30",
+      "region": "부산",
+      "place": "부산학생교육문화회관 앞 광장 (부산진구 성지곡로 15)",
+      "courses": [
+        "6km",
+        "10km",
+        "21km"
+      ],
+      "status": null,
+      "signup_url": "https://www.kormarathon.com/ko/races/2027-baegyangsan-forest-trail-run-11bc6788480d48178cd3555aa2955161",
+      "source": "kormarathon.com",
+      "type": "대회",
+      "tags": [],
+      "image_url": "https://www.kormarathon.com/api/request-assets/public/cb7b86de-7742-4cdb-bf77-66b8cfb3b9be/display",
+      "fee_min": 40000
+    },
+    {
+      "name": "제23회 영덕해변전국마라톤대회",
+      "event_date": "2027-06-13",
+      "region": "경북",
+      "place": "고래불해수욕장 일원 해안도로 (영덕군 병곡면)",
+      "courses": [
+        "5km",
+        "10km",
+        "Half"
+      ],
+      "status": null,
+      "signup_url": "https://www.kormarathon.com/ko/races/23rd-yeongdeok-beach-national-marathon-dca63def1cc24bc48b5d8368f3688f69",
+      "source": "kormarathon.com",
+      "type": "대회",
+      "tags": [],
+      "image_url": "https://www.kormarathon.com/api/request-assets/public/bfa3411e-a820-4538-a928-50be08c1c234/display",
+      "fee_min": 30000
     }
   ]
 }
