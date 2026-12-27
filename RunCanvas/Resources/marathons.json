@@ -1,26 +1,6 @@
 {
   "events": [
     {
-      "name": "2026 코리아 시즌 레이스",
-      "event_date": "2026-12-26",
-      "region": "서울",
-      "place": "상암월드컵공원 평화광장",
-      "courses": [
-        "5km",
-        "10km",
-        "Half"
-      ],
-      "status": null,
-      "signup_url": "https://www.kormarathon.com/ko/races/2026-korea-season-race",
-      "source": "kormarathon.com",
-      "type": "테마런",
-      "tags": [],
-      "image_url": "https://res.cloudinary.com/dbst091yt/image/upload/w_800,f_auto,q_auto:good/v1787890020/events/screenshots/screenshot_aHR0cHM6Ly9rLXJ1bi5r_1787890019072.jpg",
-      "reg_start_date": "2026-08-25",
-      "reg_end_date": "2026-12-16",
-      "fee_min": 50000
-    },
-    {
       "name": "2027 새해일출런",
       "event_date": "2027-01-01",
       "region": "서울",
