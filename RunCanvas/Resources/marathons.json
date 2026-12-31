@@ -59,7 +59,7 @@
       "courses": [
         "7km"
       ],
-      "status": "open",
+      "status": "closed",
       "signup_url": "https://www.kormarathon.com/ko/races/19th-jecheon-uirimji-samhan-green-trail-shirtless-marathon-4432b94a15934d22892f72ff33a7bb1a",
       "source": "kormarathon.com",
       "type": "대회",
@@ -152,7 +152,7 @@
         "Half",
         "32km"
       ],
-      "status": "open",
+      "status": "closed",
       "signup_url": "https://www.kormarathon.com/ko/races/2027-hwaseong-gungpyeonghang-winter-training-marathon-d98b7e35700c44f68bd99a384dd2730c",
       "source": "kormarathon.com",
       "type": "대회",
@@ -301,7 +301,7 @@
         "Half",
         "Full"
       ],
-      "status": "open",
+      "status": "closed",
       "signup_url": "https://www.kormarathon.com/ko/races/2027-cheongju-musimcheon-2-day-marathon-sun-88e51e9541724836bda4a07a88b45ec8",
       "source": "kormarathon.com",
       "type": "대회",
@@ -355,7 +355,7 @@
         "Half",
         "32.2km"
       ],
-      "status": "open",
+      "status": "closed",
       "signup_url": "https://www.kormarathon.com/ko/races/hope-dream-24th-winter-international-marathon-2fa4f4185ca443e8b68f78819df2c113",
       "source": "kormarathon.com",
       "type": "대회",
@@ -817,7 +817,7 @@
         "Half",
         "Full"
       ],
-      "status": null,
+      "status": "open",
       "signup_url": "https://www.kormarathon.com/ko/races/the-24th-ulsan-maeil-taewha-river-international-marathon-738a21afca3543fcb1907e5c034950ff",
       "source": "kormarathon.com",
       "type": "대회",
@@ -1006,7 +1006,7 @@
       "courses": [
         "100km"
       ],
-      "status": null,
+      "status": "open",
       "signup_url": "https://www.kormarathon.com/ko/races/23rd-cheongnamdae-ultra-marathon-939fd71a6722400a943aaf70cbe467b0",
       "source": "kormarathon.com",
       "type": "대회",
@@ -1423,7 +1423,7 @@
         "10km",
         "21km"
       ],
-      "status": null,
+      "status": "open",
       "signup_url": "https://www.kormarathon.com/ko/races/2027-baegyangsan-forest-trail-run-11bc6788480d48178cd3555aa2955161",
       "source": "kormarathon.com",
       "type": "대회",
@@ -1441,7 +1441,7 @@
         "10km",
         "Half"
       ],
-      "status": null,
+      "status": "open",
       "signup_url": "https://www.kormarathon.com/ko/races/23rd-yeongdeok-beach-national-marathon-dca63def1cc24bc48b5d8368f3688f69",
       "source": "kormarathon.com",
       "type": "대회",
