@@ -1448,6 +1448,25 @@
       "tags": [],
       "image_url": "https://www.kormarathon.com/api/request-assets/public/bfa3411e-a820-4538-a928-50be08c1c234/display",
       "fee_min": 30000
+    },
+    {
+      "name": "제40회 김완기배 UTMB 지리산 종주",
+      "event_date": "2027-08-15",
+      "region": "전남",
+      "place": "구례 화엄사 주차장·성삼재, 산청 중산리",
+      "courses": [
+        "21km",
+        "34km",
+        "40km",
+        "48km"
+      ],
+      "status": "open",
+      "signup_url": "https://www.kormarathon.com/ko/races/40th-kim-wan-gi-cup-jirisan-traverse-utmb-index-8c52052c10e941458e9e20c2bfc9fbf7",
+      "source": "kormarathon.com",
+      "type": "대회",
+      "tags": [],
+      "image_url": "https://www.kormarathon.com/api/request-assets/public/39d5fed6-73ee-41b3-ba09-03639a2b5f2a/display",
+      "fee_min": 100000
     }
   ]
 }
